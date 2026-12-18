@@ -269,17 +269,17 @@ CSS                      3 repos             █░░░░░░░░░░�
 
 <p align="center">
 
-Currently, the weather in Mexico City is: **15°C, *mainly clear***
+Currently, the weather in Mexico City is: **17°C, *overcast***
 
-Today, the sun rises at **07:03** and sets at **18:01** (UTC-6).
+Today, the sun rises at **07:04** and sets at **18:02** (UTC-6).
 
 </p>
 
 <p align="center">
 
   <sub>
-    Last updated: December 18, 2026 at 02:55 (UTC+0) ·
-    December 17, 2026 at 20:55 (UTC-6)
+    Last updated: December 18, 2026 at 16:59 (UTC+0) ·
+    December 18, 2026 at 10:59 (UTC-6)
   </sub>
 
 </p>
